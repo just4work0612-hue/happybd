@@ -1,0 +1,89 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-image: url('photos/photo11.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 90vw;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+h1, h2 {
+    color: #e74c3c;
+    font-size: 2em;
+    margin: 0 0 20px 0;
+}
+
+p {
+    font-size: 1.3em;
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+img {
+    max-width: 90vw;
+    max-height: 60vh;
+    width: auto;
+    height: auto;
+    border-radius: 15px;
+    object-fit: contain;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #9b59b6;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #8e44ad;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+        max-width: 95vw;
+    }
+    
+    h1, h2 {
+        font-size: 1.6em;
+    }
+    
+    p {
+        font-size: 1.1em;
+    }
+    
+    img {
+        max-width: 95vw;
+        max-height: 50vh;
+    }
+}
